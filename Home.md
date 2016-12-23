@@ -4,8 +4,8 @@ You can identify methods that have not been called from anywhere!
 
 Read for more info:
 
-- [Getting Started]
+- [[Getting Started]]
 - [Configuration]
 - [Show / Hide WebUI]
-- [Useful commands]
-- [Collaboration with static analysis tool]
+- [Useful Commands]
+- [Collaboration With Static Analysis Tool]
