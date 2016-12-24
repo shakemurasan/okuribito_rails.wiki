@@ -46,6 +46,7 @@ And put it in the path defined in `config/initializers/okuribito_rails.rb`.
 # How to use
 
 When you launch the Rails application, OkuribitoRails starts monitoring the method call. (According to the description of yaml)  
+
 When a specified method call occurs, OkuribitoRails registers the information in the DB.  
 By accessing WebUI, you can view method call status and method call log.
 
