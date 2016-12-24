@@ -50,14 +50,14 @@ When you launch the Rails application, OkuribitoRails starts monitoring the meth
 When a specified method call occurs, OkuribitoRails registers the information in the DB.  
 By accessing WebUI, you can view method call status and method call log.
 
-## View method call status
+## Viewing monitored methods
 
 By accessing the following URL, you can view the method call status.
 ```
 (RAILS_ROOT)/okuribito_rails/method_call_situations
 ```
 
-## View method call log
+## Viewing call history of monitored methods
 
 By accessing the following URL, you can view the method call log.
 ```
