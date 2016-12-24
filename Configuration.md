@@ -1,6 +1,6 @@
 OkuribitoRails supports the following setting in `config/initializers/okuribito.rb`.
 
-Example:
+## Example
 ```ruby
 OkuribitoRails.configure do |config|
   config.setting_path = "config/okuribito.yml"
@@ -10,7 +10,7 @@ OkuribitoRails.configure do |config|
 end
 ```
 
-Settings:
+## Available settings
 - setting_path
   - The path of the yaml file that describes the method you want to monitor.
 - once_detect
