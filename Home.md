@@ -5,7 +5,7 @@ You can identify methods that have not been called from anywhere!
 Read for more info:
 
 - [[Getting Started]]
-- [Configuration]
-- [Show / Hide WebUI]
-- [Useful Commands]
-- [Collaboration With Static Analysis Tool]
+- [[Configuration]]
+- Show / Hide WebUI
+- Useful Commands
+- Collaboration With Static Analysis Tool
