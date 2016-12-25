@@ -57,9 +57,13 @@ By accessing the following URL, you can view the method call status.
 (RAILS_ROOT)/okuribito_rails/method_call_situations
 ```
 
+![Sample](https://raw.githubusercontent.com/muramurasan/okuribito_rails/master/doc/method_call_situations.png)
+
 ## Viewing call history of monitored methods
 
 By accessing the following URL, you can view the method call log.
 ```
 (RAILS_ROOT)/okuribito_rails/method_call_logs
 ```
+
+![Sample](https://raw.githubusercontent.com/muramurasan/okuribito_rails/master/doc/method_call_logs.png)
