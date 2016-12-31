@@ -1,6 +1,6 @@
 OkuribitoRails supports the following setting in `config/initializers/okuribito.rb`.
 
-## Example
+## Example (Default)
 ```ruby
 OkuribitoRails.configure do |config|
   config.setting_path = "config/okuribito.yml"
@@ -11,14 +11,15 @@ OkuribitoRails.configure do |config|
 end
 ```
 
-## Available settings
-- setting_path
-  - The path of the yaml file that describes the method you want to monitor.
+## Available configuration options
+- setting_path (required)
+  - OkuribitoRails monitor methods that specified in the YAML file.
 - once_detect
-  - Detecting method calls only once during application running.
+  - OkuribitoRails detect method calls only once during application running.
 - prohibit_webui
-  - You will not be able to access the Web UI in the specified environment.
+  - OkuribitoRails hide web UI in the specified environment.
 - prohibit_observe
-  - OkuribitoRails will not monitor method calls in the specified environment.
+  - OkuribitoRails does not monitor method calls in the specified environment.
 - force_eager_load
   - OkuribitoRails run `Rails.application.eager_load!` in the specified environment.
+  - This option is required when monitor method calls for test/development environment.
