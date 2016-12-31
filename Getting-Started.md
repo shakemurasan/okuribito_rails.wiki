@@ -16,11 +16,10 @@ Run the installer.
 rails g okuribito_rails:install
 ```
 
-The installer makes the following settings.
-
-- Create migration files (Used by OkuribitoRails)
-- Updating routing (Mount engine)
-- Create default configuration
+The installer will automatically configure following settings.
+- Create migration files for OkuribitoRails
+- Updating `routes.rb` to mount OkuribitoRails
+- Create default configuration for OkuribitoRails
 
 ## Run db:migrate
 
