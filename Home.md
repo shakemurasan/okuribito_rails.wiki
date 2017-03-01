@@ -6,6 +6,6 @@ Read for more info:
 
 - [[Getting Started]]
 - [[Configuration]]
-- Show / Hide WebUI
+- [[Show / Hide WebUI]]
 - Useful Commands
 - Collaboration With Static Analysis Tool
